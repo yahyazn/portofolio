@@ -1,0 +1,8 @@
+{
+  "name": "Yahya Zarkasi Nur — Portfolio",
+  "description": "Portofolio interaktif Yahya Zarkasi Nur dengan hero 3D Three.js, kartu profil fisik, showcase portofolio, dan kanvas kontak reaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
