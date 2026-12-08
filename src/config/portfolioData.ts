@@ -53,7 +53,7 @@ export const PORTFOLIO_CONFIG = {
   // Identitas utama
   name: 'Yahya Zarkasi Nur',
   shortMark: 'Yahya ZN',
-  role: 'Web & Mobile Developer · Mahasiswa Teknik Komputer',
+  role: 'Web & Mobile Developer · IoT & Computer Vision',
   location: 'Lamongan, Jawa Timur · Terbuka untuk Kolaborasi',
 
   // Teks utama pada bagian Beranda (Home)
@@ -86,7 +86,7 @@ export const PORTFOLIO_CONFIG = {
     // File CV ada di folder public/
     cvUrl: '/cv-yahya-zarkasi-nur.pdf',
     shortBio:
-      'Mahasiswa aktif S1 Teknik Komputer semester empat yang tertarik pada pengembangan aplikasi mobile, UI/UX design, dan mikrokontroler. Berpengalaman membangun aplikasi mobile dengan Flutter serta membuat prototipe menggunakan Figma. Mampu bekerja dalam tim, mudah beradaptasi, dan siap mengembangkan keterampilan teknis maupun profesional.',
+      'Mahasiswa semester tujuh S1 Teknik Komputer yang berfokus pada pengembangan aplikasi mobile dan web, UI/UX, serta integrasi IoT dan computer vision. Berpengalaman membangun aplikasi Flutter, platform web React/Next.js, dashboard monitoring, prototipe Figma, dan perangkat IoT berbasis ESP32. Aktif memimpin organisasi, mudah beradaptasi, dan terbiasa menerjemahkan kebutuhan pengguna menjadi solusi digital yang fungsional.',
     education: [
       {
         id: 'edu-1',
@@ -108,8 +108,8 @@ export const PORTFOLIO_CONFIG = {
       {
         id: 'exp-1',
         organization: 'HIMAKOM UMLA',
-        title: 'Wakil Ketua',
-        period: '2024 – Sekarang',
+        title: 'Ketua',
+        period: '2025 – 2026',
         logoKey: 'work-komunitas',
         logoUrl: '/logos/himakom.png',
       },
@@ -117,7 +117,7 @@ export const PORTFOLIO_CONFIG = {
         id: 'exp-2',
         organization: 'HMI Komisariat Mbah Lamong',
         title: 'Ketua Bidang Pengembangan Keterampilan & Kewirausahaan',
-        period: '2025 – Sekarang',
+        period: '2025 – 2026',
         logoKey: 'work-komunitas',
         logoUrl: '/logos/hmi.png',
       },
