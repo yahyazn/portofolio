@@ -164,7 +164,7 @@ export function MusicPlayer() {
 
         <div className="min-w-0">
           <p
-            className="max-w-[78px] truncate text-[11px] font-semibold leading-tight text-slate-900 sm:max-w-[130px] sm:text-xs"
+            className="max-w-[78px] truncate text-[11px] font-semibold italic leading-tight text-slate-900 sm:max-w-[130px] sm:text-xs"
             title={music.title}
           >
             {music.title}
