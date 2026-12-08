@@ -14,7 +14,8 @@ export type TimelineLogoKey =
   | 'tool-tailwind'
   | 'tool-figma'
   | 'tool-nodejs'
-  | 'tool-gsap';
+  | 'tool-gsap'
+  | 'tool-generic';
 
 interface TimelineLogoProps {
   logoKey: TimelineLogoKey;
@@ -196,6 +197,28 @@ const renderVectorLogo = (logoKey: TimelineLogoKey): React.ReactNode => {
             strokeWidth="1.2"
           />
           <circle cx="12" cy="12" r="3" fill="#ffffff" />
+        </svg>
+      );
+    case 'tool-generic':
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" aria-hidden="true">
+          <rect
+            x="4"
+            y="4"
+            width="16"
+            height="16"
+            rx="4"
+            fill="#f1f5f9"
+            stroke="#94a3b8"
+            strokeWidth="1.4"
+          />
+          <path
+            d="M9.5 9L7 12L9.5 15M14.5 9L17 12L14.5 15"
+            stroke="#0ea5e9"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
         </svg>
       );
     case 'tool-gsap':

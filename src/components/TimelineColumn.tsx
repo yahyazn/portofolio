@@ -46,7 +46,7 @@ export const TimelineColumn: React.FC<TimelineColumnProps> = ({ title, items }) 
   };
 
   return (
-    <div className="flex flex-col">
+    <div className="mx-auto flex w-full max-w-xs flex-col">
       <div className="mb-2.5 flex items-center justify-between">
         <h3 className="font-display text-sm font-bold tracking-tight text-slate-950">
           {title}
