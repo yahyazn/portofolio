@@ -7,6 +7,7 @@ import { PortfolioSection } from './components/PortfolioSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { WaveFieldCanvas } from './components/WaveFieldCanvas';
+import { MusicPlayer } from './components/MusicPlayer';
 import type { PortfolioFolderId } from './config/portfolioData';
 import { prefersReducedMotion } from './utils/webgl';
 
@@ -87,6 +88,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <MusicPlayer />
     </div>
   );
 }

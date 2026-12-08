@@ -65,6 +65,18 @@ export const PORTFOLIO_CONFIG = {
       'Mahasiswa S1 Teknik Komputer yang berfokus pada pengembangan aplikasi Flutter, web, UI/UX, serta mikrokontroler — memadukan logika teknis dengan desain yang mudah digunakan.',
   },
 
+  // Musik latar (diputar di seluruh halaman, fade-in saat mulai)
+  music: {
+    enabled: true,
+    src: '/music/waking-up-together-with-you.mp3',
+    title: 'Waking Up Together With You',
+    artist: 'Ardhito Pramono',
+    targetVolume: 0.4,
+    fadeInMs: 2500,
+    loop: true,
+    autoplay: true,
+  },
+
   // Bagian About me (nama, deskripsi singkat, pendidikan, pengalaman, tools, dan link PDF CV)
   about: {
     tilt: {

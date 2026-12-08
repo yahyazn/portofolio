@@ -80,6 +80,20 @@
   }
 }
 
+@keyframes music-equalize {
+  0%, 100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-music-equalize {
+  transform-origin: bottom;
+  animation: music-equalize 0.9s ease-in-out infinite;
+}
+
 .animate-float-gentle {
   animation: float-gentle 5.4s ease-in-out infinite;
 }
@@ -95,7 +109,8 @@
 @media (prefers-reduced-motion: reduce) {
   .animate-float-gentle,
   .animate-float-gentle-alt,
-  .animate-project-enter {
+  .animate-project-enter,
+  .animate-music-equalize {
     animation: none;
   }
 }
