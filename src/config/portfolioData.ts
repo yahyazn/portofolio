@@ -247,21 +247,6 @@ export const PORTFOLIO_CONFIG = {
   portfolioItems: [
     // --- FOLDER: PROJECT ---
     {
-      id: 'nutrisi-ompreng-mbg',
-      folder: 'project',
-      title: 'Estimasi Nutrisi 1 Ompreng MBG',
-      category: 'AI Computer Vision',
-      year: '2026',
-      issuerOrClient: 'Proyek Kuliah — Kecerdasan Tiruan',
-      summary:
-        'Estimasi kandungan gizi satu ompreng MBG dari foto: model YOLO mendeteksi komponen makanan, lalu menghitung kalori, protein, lemak, dan karbohidrat per item beserta totalnya.',
-      explanation:
-        'Pengguna mengunggah atau memotret ompreng, memilih ukuran porsi (Kecil/Sedang/Besar), dan mengatur ambang confidence. Backend FastAPI + Ultralytics YOLO mendeteksi komponen (nasi, ayam, telur, tempe, tahu, sayur, dan lainnya), mencocokkannya dengan dataset nutrisi, lalu mengembalikan bounding box, gizi per item, dan total. Antarmuka Next.js 16 + Tailwind CSS v4 menampilkan hasil deteksi dan ringkasan nutrisi. Dibuat untuk tugas mata kuliah Kecerdasan Tiruan.',
-      tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'Python', 'YOLO', 'Computer Vision'],
-      imageUrl: '/mbg.jpg',
-      published: false,
-    },
-    {
       id: 'adven-matter',
       folder: 'project',
       title: 'ADVEN MATTER',
@@ -276,6 +261,51 @@ export const PORTFOLIO_CONFIG = {
       imageUrl: '/advenmatter.jpg',
       published: true,
       url: 'https://advenmatter.vercel.app/',
+    },
+    {
+      id: 'wagos',
+      folder: 'project',
+      title: 'Wagos',
+      category: 'Web App (In Progress)',
+      year: '2026',
+      issuerOrClient: 'Proyek Mandiri',
+      summary:
+        'Website pemesanan yang sedang dikembangkan dengan Next.js dan Node.js.',
+      explanation:
+        'Proyek web pemesanan yang tengah dikembangkan menggunakan Next.js pada sisi antarmuka dan Node.js untuk layanan backend. Masih dalam tahap pengembangan aktif.',
+      tags: ['Next.js', 'Node.js'],
+      imageUrl: '/wagos.jpg',
+      published: false,
+    },
+    {
+      id: 'aeris',
+      folder: 'project',
+      title: 'AERIS',
+      category: 'IoT & Mikrokontroler',
+      year: '2026',
+      issuerOrClient: 'Proyek Kuliah',
+      summary:
+        'Alat monitoring kualitas udara real-time berbasis IoT — AERIS (Air Environment Real-Time Intelligent Sensor) — yang diimplementasikan di Desa Sidokelar.',
+      explanation:
+        'AERIS (Air Environment Real-Time Intelligent Sensor) adalah perangkat IoT untuk memantau kualitas udara secara real-time. Perangkat membaca parameter lingkungan melalui sensor, menampilkan status kualitas udara di layar, dan mengirim data ke dashboard untuk pemantauan. Diimplementasikan di Desa Sidokelar sebagai proyek mata kuliah untuk mendukung pemantauan lingkungan warga. Dibangun menggunakan mikrokontroler dan sensor kualitas udara.',
+      tags: ['IoT', 'ESP32', 'Sensor Kualitas Udara', 'Monitoring Real-Time'],
+      imageUrl: '/aeris.jpg',
+      published: false,
+    },
+    {
+      id: 'nutrisi-ompreng-mbg',
+      folder: 'project',
+      title: 'Estimasi Nutrisi 1 Ompreng MBG',
+      category: 'AI Computer Vision',
+      year: '2026',
+      issuerOrClient: 'Proyek Kuliah — Kecerdasan Tiruan',
+      summary:
+        'Estimasi kandungan gizi satu ompreng MBG dari foto: model YOLO mendeteksi komponen makanan, lalu menghitung kalori, protein, lemak, dan karbohidrat per item beserta totalnya.',
+      explanation:
+        'Pengguna mengunggah atau memotret ompreng, memilih ukuran porsi (Kecil/Sedang/Besar), dan mengatur ambang confidence. Backend FastAPI + Ultralytics YOLO mendeteksi komponen (nasi, ayam, telur, tempe, tahu, sayur, dan lainnya), mencocokkannya dengan dataset nutrisi, lalu mengembalikan bounding box, gizi per item, dan total. Antarmuka Next.js 16 + Tailwind CSS v4 menampilkan hasil deteksi dan ringkasan nutrisi. Dibuat untuk tugas mata kuliah Kecerdasan Tiruan.',
+      tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'Python', 'YOLO', 'Computer Vision'],
+      imageUrl: '/mbg.jpg',
+      published: false,
     },
     {
       id: 'si-skrining-tb',
@@ -337,21 +367,6 @@ export const PORTFOLIO_CONFIG = {
         'Aplikasi mobile dibangun dengan Flutter dan Dart untuk membantu anak belajar melalui materi interaktif, sementara admin mengelola konten, memantau progres, dan menilai hasil belajar.',
       tags: ['Flutter', 'Dart'],
       proceduralVisual: true,
-      published: false,
-    },
-    {
-      id: 'wagos',
-      folder: 'project',
-      title: 'Wagos',
-      category: 'Web App (In Progress)',
-      year: '2026',
-      issuerOrClient: 'Proyek Mandiri',
-      summary:
-        'Website pemesanan yang sedang dikembangkan dengan Next.js dan Node.js.',
-      explanation:
-        'Proyek web pemesanan yang tengah dikembangkan menggunakan Next.js pada sisi antarmuka dan Node.js untuk layanan backend. Masih dalam tahap pengembangan aktif.',
-      tags: ['Next.js', 'Node.js'],
-      imageUrl: '/wagos.jpg',
       published: false,
     },
     {
