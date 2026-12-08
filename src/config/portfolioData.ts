@@ -247,6 +247,21 @@ export const PORTFOLIO_CONFIG = {
   portfolioItems: [
     // --- FOLDER: PROJECT ---
     {
+      id: 'nutrisi-ompreng-mbg',
+      folder: 'project',
+      title: 'Estimasi Nutrisi 1 Ompreng MBG',
+      category: 'AI Computer Vision',
+      year: '2026',
+      issuerOrClient: 'Proyek Kuliah — Kecerdasan Tiruan',
+      summary:
+        'Estimasi kandungan gizi satu ompreng MBG dari foto: model YOLO mendeteksi komponen makanan, lalu menghitung kalori, protein, lemak, dan karbohidrat per item beserta totalnya.',
+      explanation:
+        'Pengguna mengunggah atau memotret ompreng, memilih ukuran porsi (Kecil/Sedang/Besar), dan mengatur ambang confidence. Backend FastAPI + Ultralytics YOLO mendeteksi komponen (nasi, ayam, telur, tempe, tahu, sayur, dan lainnya), mencocokkannya dengan dataset nutrisi, lalu mengembalikan bounding box, gizi per item, dan total. Antarmuka Next.js 16 + Tailwind CSS v4 menampilkan hasil deteksi dan ringkasan nutrisi. Dibuat untuk tugas mata kuliah Kecerdasan Tiruan.',
+      tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'Python', 'YOLO', 'Computer Vision'],
+      imageUrl: '/mbg.jpg',
+      published: false,
+    },
+    {
       id: 'adven-matter',
       folder: 'project',
       title: 'ADVEN MATTER',
@@ -336,7 +351,7 @@ export const PORTFOLIO_CONFIG = {
       explanation:
         'Proyek web pemesanan yang tengah dikembangkan menggunakan Next.js pada sisi antarmuka dan Node.js untuk layanan backend. Masih dalam tahap pengembangan aktif.',
       tags: ['Next.js', 'Node.js'],
-      proceduralVisual: true,
+      imageUrl: '/wagos.jpg',
       published: false,
     },
     {
