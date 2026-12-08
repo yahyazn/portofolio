@@ -8,7 +8,7 @@ import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { WaveFieldCanvas } from './components/WaveFieldCanvas';
 import { MusicPlayer } from './components/MusicPlayer';
-import type { PortfolioFolderId } from './config/portfolioData';
+import { PORTFOLIO_CONFIG, type PortfolioFolderId } from './config/portfolioData';
 import { prefersReducedMotion } from './utils/webgl';
 
 export default function App() {
@@ -28,6 +28,16 @@ export default function App() {
     });
     lenisRef.current = lenis;
 
+    if (
+      PORTFOLIO_CONFIG.music.enabled &&
+      sessionStorage.getItem('portfolio:intro') === null
+    ) {
+      lenis.stop();
+    }
+
+    const handleIntroDismissed = () => lenis.start();
+    window.addEventListener('portfolio:intro-dismissed', handleIntroDismissed);
+
     let rafId = 0;
     const raf = (time: number) => {
       lenis.raf(time);
@@ -36,6 +46,10 @@ export default function App() {
     rafId = requestAnimationFrame(raf);
 
     return () => {
+      window.removeEventListener(
+        'portfolio:intro-dismissed',
+        handleIntroDismissed,
+      );
       cancelAnimationFrame(rafId);
       lenis.destroy();
       lenisRef.current = null;
