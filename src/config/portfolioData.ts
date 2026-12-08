@@ -86,7 +86,7 @@ export const PORTFOLIO_CONFIG = {
     // File CV ada di folder public/
     cvUrl: '/cv-yahya-zarkasi-nur.pdf',
     shortBio:
-      'Mahasiswa semester tujuh S1 Teknik Komputer yang berfokus pada pengembangan aplikasi mobile dan web, UI/UX, serta integrasi IoT dan computer vision. Berpengalaman membangun aplikasi Flutter, platform web React/Next.js, dashboard monitoring, prototipe Figma, dan perangkat IoT berbasis ESP32. Aktif memimpin organisasi, mudah beradaptasi, dan terbiasa menerjemahkan kebutuhan pengguna menjadi solusi digital yang fungsional.',
+      'Mahasiswa semester tujuh S1 Teknik Komputer yang berfokus pada pengembangan aplikasi mobile dan web, UI/UX, serta integrasi IoT dan computer vision. Berpengalaman membangun aplikasi mobile, platform web React/Next.js, dashboard monitoring, prototipe Figma, dan perangkat IoT berbasis ESP32, serta terbiasa berkolaborasi, mudah beradaptasi, dan komunikatif.',
     education: [
       {
         id: 'edu-1',
