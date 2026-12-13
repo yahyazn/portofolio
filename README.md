@@ -6,7 +6,7 @@ Website portofolio responsif 60fps yang dibangun menggunakan **React 19**, **Typ
 
 ```text
 ├── public/
-│   └── cv-raka-pratama.pdf            # File PDF CV Anda (ganti dengan PDF CV asli)
+│   └── cv-yahyazn.pdf            # File PDF CV Anda (ganti dengan PDF CV asli)
 ├── index.html                         # Metadata dokumen & Google Fonts (Outfit & Plus Jakarta Sans)
 ├── src/
 │   ├── main.tsx                       # Titik masuk aplikasi React
@@ -34,7 +34,7 @@ Website portofolio responsif 60fps yang dibangun menggunakan **React 19**, **Typ
 
 ## Kustomisasi Konten
 
-1. **CV PDF**: Ganti file `public/cv-raka-pratama.pdf` dengan dokumen CV PDF Anda atau ubah `about.cvUrl` di `src/config/portfolioData.ts`.
+1. **CV PDF**: Ganti file `public/cv-yahyazn.pdf` dengan dokumen CV PDF Anda atau ubah `about.cvUrl` di `src/config/portfolioData.ts`.
 2. **Identitas & About me**: Edit `name`, `role`, `about.shortBio`, `about.experiences`, dan `about.tools` di `src/config/portfolioData.ts`.
 3. **3 Folder Portofolio (`project`, `certificate`, `awards`)**:
    - Tambahkan item ke `portfolioItems` dengan `folder: 'project' | 'certificate' | 'awards'`.
